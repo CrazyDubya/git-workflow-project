@@ -1,74 +1,74 @@
 {
-  "timestamp": "2026-11-28T01:39:27Z",
+  "timestamp": "2026-11-28T22:51:15Z",
   "recentCommits": [
+    {
+      "hash": "b13d4d5a",
+      "subject": "Merge pull request #3 from CrazyDubya/instinct/workflow-head-ref-env",
+      "author": "Puppuccino",
+      "date": "13 seconds ago"
+    }
+,
+    {
+      "hash": "f0325f92",
+      "subject": "Merge pull request #2 from CrazyDubya/instinct/sibling-creators-base-check",
+      "author": "Puppuccino",
+      "date": "17 seconds ago"
+    }
+,
+    {
+      "hash": "9a532544",
+      "subject": "branch-protection-check: pass head_ref/base_ref via env instead of interpolating into run scripts",
+      "author": "Instinct 🦆",
+      "date": "2 hours ago"
+    }
+,
+    {
+      "hash": "25a9636e",
+      "subject": "fix: sibling branch creators stop when base checkout fails",
+      "author": "Instinct 🦆",
+      "date": "7 hours ago"
+    }
+,
+    {
+      "hash": "46802896",
+      "subject": "chore: update dashboard data [skip ci]",
+      "author": "Dashboard Bot",
+      "date": "21 hours ago"
+    }
+,
     {
       "hash": "15e5e772",
       "subject": "chore: update dashboard data [skip ci]",
       "author": "Dashboard Bot",
-      "date": "7 hours ago"
+      "date": "28 hours ago"
     }
 ,
     {
       "hash": "ad8849af",
       "subject": "chore: update dashboard data [skip ci]",
       "author": "Dashboard Bot",
-      "date": "24 hours ago"
+      "date": "2 days ago"
     }
 ,
     {
       "hash": "f4d50836",
       "subject": "chore: update dashboard data [skip ci]",
       "author": "Dashboard Bot",
-      "date": "31 hours ago"
+      "date": "2 days ago"
     }
 ,
     {
       "hash": "bef52961",
       "subject": "chore: update dashboard data [skip ci]",
       "author": "Dashboard Bot",
-      "date": "2 days ago"
+      "date": "3 days ago"
     }
 ,
     {
       "hash": "7c53ecac",
       "subject": "chore: update dashboard data [skip ci]",
       "author": "Dashboard Bot",
-      "date": "3 days ago"
-    }
-,
-    {
-      "hash": "6c74775e",
-      "subject": "chore: update dashboard data [skip ci]",
-      "author": "Dashboard Bot",
       "date": "4 days ago"
-    }
-,
-    {
-      "hash": "2f27ed8a",
-      "subject": "Merge reviewed fix #1 [skip ci]",
-      "author": "Puppuccino",
-      "date": "6 days ago"
-    }
-,
-    {
-      "hash": "ca088be8",
-      "subject": "fix: stop feature creation when required base checkout fails [skip ci]",
-      "author": "Puppuccino",
-      "date": "6 days ago"
-    }
-,
-    {
-      "hash": "4d663e97",
-      "subject": "chore: update dashboard data [skip ci]",
-      "author": "Dashboard Bot",
-      "date": "7 days ago"
-    }
-,
-    {
-      "hash": "59e3fe15",
-      "subject": "chore: update dashboard data [skip ci]",
-      "author": "Dashboard Bot",
-      "date": "7 days ago"
     }
 
   ]

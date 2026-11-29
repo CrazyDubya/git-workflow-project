@@ -69,6 +69,7 @@ jobs:
         BASE_REF: ${{ github.base_ref }}
         HEAD_SHA: ${{ github.event.pull_request.head.sha }}
       run: |
+        COMMIT_RE='^(feat|fix|docs|style|refactor|test|chore|WIP)(\(.+\))?: .+'
         echo "🔍 Checking commit message format..."
         
         # Get commits in this PR
@@ -78,7 +79,7 @@ jobs:
           echo "Checking: $commit_msg"
           
           # Check conventional commit format
-          if [[ "$commit_msg" =~ ^(feat|fix|docs|style|refactor|test|chore|WIP)(\(.+\))?: .+ ]]; then
+          if [[ "$commit_msg" =~ $COMMIT_RE ]]; then
             echo "✅ Commit message format is correct"
           else
             echo "❌ Commit message format violation: $commit_msg"

@@ -1,6 +1,55 @@
 {
-  "timestamp": "2026-11-30T21:46:08Z",
+  "timestamp": "2026-11-30T23:03:09Z",
   "recentCommits": [
+    {
+      "hash": "2d4be078",
+      "subject": "Merge pull request #5 from CrazyDubya/instinct/dashboard-least-privilege",
+      "author": "Puppuccino",
+      "date": "15 seconds ago"
+    }
+,
+    {
+      "hash": "4db446a9",
+      "subject": "Merge pull request #4 from CrazyDubya/hotfix/dashboard-no-push-on-pr",
+      "author": "Puppuccino",
+      "date": "25 seconds ago"
+    }
+,
+    {
+      "hash": "756c8582",
+      "subject": "chore: update dashboard data [skip ci]",
+      "author": "Dashboard Bot",
+      "date": "77 minutes ago"
+    }
+,
+    {
+      "hash": "c0c56b1b",
+      "subject": "fix(ci): keep the write token out of steps that run repository scripts",
+      "author": "Instinct",
+      "date": "2 days ago"
+    }
+,
+    {
+      "hash": "7a7effcd",
+      "subject": "fix(ci): put the commit-message regex in a variable (bash [[ ]] cannot parse it inline)",
+      "author": "Instinct",
+      "date": "2 days ago"
+    }
+,
+    {
+      "hash": "e9c9e9b5",
+      "subject": "fix(ci): compare commits against the PR head sha, not a branch name that is not checked out",
+      "author": "Instinct",
+      "date": "2 days ago"
+    }
+,
+    {
+      "hash": "6f90c1c5",
+      "subject": "fix(ci): do not push dashboard data from pull_request runs",
+      "author": "Instinct",
+      "date": "2 days ago"
+    }
+,
     {
       "hash": "141895e8",
       "subject": "chore: update dashboard data [skip ci]",
@@ -20,55 +69,6 @@
       "subject": "Merge pull request #2 from CrazyDubya/instinct/sibling-creators-base-check",
       "author": "Puppuccino",
       "date": "2 days ago"
-    }
-,
-    {
-      "hash": "9a532544",
-      "subject": "branch-protection-check: pass head_ref/base_ref via env instead of interpolating into run scripts",
-      "author": "Instinct 🦆",
-      "date": "2 days ago"
-    }
-,
-    {
-      "hash": "25a9636e",
-      "subject": "fix: sibling branch creators stop when base checkout fails",
-      "author": "Instinct 🦆",
-      "date": "2 days ago"
-    }
-,
-    {
-      "hash": "46802896",
-      "subject": "chore: update dashboard data [skip ci]",
-      "author": "Dashboard Bot",
-      "date": "3 days ago"
-    }
-,
-    {
-      "hash": "15e5e772",
-      "subject": "chore: update dashboard data [skip ci]",
-      "author": "Dashboard Bot",
-      "date": "3 days ago"
-    }
-,
-    {
-      "hash": "ad8849af",
-      "subject": "chore: update dashboard data [skip ci]",
-      "author": "Dashboard Bot",
-      "date": "4 days ago"
-    }
-,
-    {
-      "hash": "f4d50836",
-      "subject": "chore: update dashboard data [skip ci]",
-      "author": "Dashboard Bot",
-      "date": "4 days ago"
-    }
-,
-    {
-      "hash": "bef52961",
-      "subject": "chore: update dashboard data [skip ci]",
-      "author": "Dashboard Bot",
-      "date": "5 days ago"
     }
 
   ]

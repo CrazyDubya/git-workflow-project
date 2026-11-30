@@ -1,5 +1,5 @@
 Git Workflow Dashboard Status Summary
-Generated: Mon Nov 30 21:46:08 UTC 2026
+Generated: Mon Nov 30 23:03:09 UTC 2026
 
 Repository Status:
 - Current Branch: main
@@ -10,15 +10,15 @@ Repository Status:
 - Repository Status: clean
 - Stash Count: 0
 
-Last Commit: 141895e8 - chore: update dashboard data [skip ci] (2 days ago)
+Last Commit: 2d4be078 - Merge pull request #5 from CrazyDubya/instinct/dashboard-least-privilege (15 seconds ago)
 Remote URL: https://github.com/CrazyDubya/git-workflow-project
 
 Branch Breakdown:
   * main
 
 Recent Activity:
-  141895e8 chore: update dashboard data [skip ci]
-  b13d4d5a Merge pull request #3 from CrazyDubya/instinct/workflow-head-ref-env
-  f0325f92 Merge pull request #2 from CrazyDubya/instinct/sibling-creators-base-check
-  9a532544 branch-protection-check: pass head_ref/base_ref via env instead of interpolating into run scripts
-  25a9636e fix: sibling branch creators stop when base checkout fails
+  2d4be078 Merge pull request #5 from CrazyDubya/instinct/dashboard-least-privilege
+  4db446a9 Merge pull request #4 from CrazyDubya/hotfix/dashboard-no-push-on-pr
+  756c8582 chore: update dashboard data [skip ci]
+  c0c56b1b fix(ci): keep the write token out of steps that run repository scripts
+  7a7effcd fix(ci): put the commit-message regex in a variable (bash [[ ]] cannot parse it inline)

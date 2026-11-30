@@ -67,18 +67,19 @@ jobs:
       if: github.event_name == 'pull_request'
       env:
         BASE_REF: ${{ github.base_ref }}
-        HEAD_REF: ${{ github.head_ref }}
+        HEAD_SHA: ${{ github.event.pull_request.head.sha }}
       run: |
+        COMMIT_RE='^(feat|fix|docs|style|refactor|test|chore|WIP)(\(.+\))?: .+'
         echo "🔍 Checking commit message format..."
         
         # Get commits in this PR
-        git log --format="%s" "origin/$BASE_REF".."$HEAD_REF" > pr_commits.txt
+        git log --format="%s" "origin/$BASE_REF".."$HEAD_SHA" > pr_commits.txt
         
         while IFS= read -r commit_msg; do
           echo "Checking: $commit_msg"
           
           # Check conventional commit format
-          if [[ "$commit_msg" =~ ^(feat|fix|docs|style|refactor|test|chore|WIP)(\(.+\))?: .+ ]]; then
+          if [[ "$commit_msg" =~ $COMMIT_RE ]]; then
             echo "✅ Commit message format is correct"
           else
             echo "❌ Commit message format violation: $commit_msg"

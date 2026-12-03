@@ -1,74 +1,74 @@
 {
-  "timestamp": "2026-12-02T06:16:54Z",
+  "timestamp": "2026-12-03T10:48:25Z",
   "recentCommits": [
+    {
+      "hash": "d242770d",
+      "subject": "chore: update dashboard data [skip ci]",
+      "author": "Dashboard Bot",
+      "date": "29 hours ago"
+    }
+,
     {
       "hash": "589ea9ae",
       "subject": "chore: update dashboard data [skip ci]",
       "author": "Dashboard Bot",
-      "date": "31 hours ago"
+      "date": "3 days ago"
     }
 ,
     {
       "hash": "2d4be078",
       "subject": "Merge pull request #5 from CrazyDubya/instinct/dashboard-least-privilege",
       "author": "Puppuccino",
-      "date": "31 hours ago"
+      "date": "3 days ago"
     }
 ,
     {
       "hash": "4db446a9",
       "subject": "Merge pull request #4 from CrazyDubya/hotfix/dashboard-no-push-on-pr",
       "author": "Puppuccino",
-      "date": "31 hours ago"
+      "date": "3 days ago"
     }
 ,
     {
       "hash": "756c8582",
       "subject": "chore: update dashboard data [skip ci]",
       "author": "Dashboard Bot",
-      "date": "33 hours ago"
+      "date": "3 days ago"
     }
 ,
     {
       "hash": "c0c56b1b",
       "subject": "fix(ci): keep the write token out of steps that run repository scripts",
       "author": "Instinct",
-      "date": "3 days ago"
+      "date": "4 days ago"
     }
 ,
     {
       "hash": "7a7effcd",
       "subject": "fix(ci): put the commit-message regex in a variable (bash [[ ]] cannot parse it inline)",
       "author": "Instinct",
-      "date": "3 days ago"
+      "date": "4 days ago"
     }
 ,
     {
       "hash": "e9c9e9b5",
       "subject": "fix(ci): compare commits against the PR head sha, not a branch name that is not checked out",
       "author": "Instinct",
-      "date": "3 days ago"
+      "date": "4 days ago"
     }
 ,
     {
       "hash": "6f90c1c5",
       "subject": "fix(ci): do not push dashboard data from pull_request runs",
       "author": "Instinct",
-      "date": "3 days ago"
+      "date": "5 days ago"
     }
 ,
     {
       "hash": "141895e8",
       "subject": "chore: update dashboard data [skip ci]",
       "author": "Dashboard Bot",
-      "date": "3 days ago"
-    }
-,
-    {
-      "hash": "b13d4d5a",
-      "subject": "Merge pull request #3 from CrazyDubya/instinct/workflow-head-ref-env",
-      "author": "Puppuccino",
-      "date": "3 days ago"
+      "date": "5 days ago"
     }
 
   ]

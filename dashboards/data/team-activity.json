@@ -1,11 +1,18 @@
 {
-  "timestamp": "2026-12-03T10:48:25Z",
+  "timestamp": "2026-12-04T07:16:43Z",
   "recentCommits": [
+    {
+      "hash": "876906ca",
+      "subject": "chore: update dashboard data [skip ci]",
+      "author": "Dashboard Bot",
+      "date": "20 hours ago"
+    }
+,
     {
       "hash": "d242770d",
       "subject": "chore: update dashboard data [skip ci]",
       "author": "Dashboard Bot",
-      "date": "29 hours ago"
+      "date": "2 days ago"
     }
 ,
     {
@@ -40,34 +47,27 @@
       "hash": "c0c56b1b",
       "subject": "fix(ci): keep the write token out of steps that run repository scripts",
       "author": "Instinct",
-      "date": "4 days ago"
+      "date": "5 days ago"
     }
 ,
     {
       "hash": "7a7effcd",
       "subject": "fix(ci): put the commit-message regex in a variable (bash [[ ]] cannot parse it inline)",
       "author": "Instinct",
-      "date": "4 days ago"
+      "date": "5 days ago"
     }
 ,
     {
       "hash": "e9c9e9b5",
       "subject": "fix(ci): compare commits against the PR head sha, not a branch name that is not checked out",
       "author": "Instinct",
-      "date": "4 days ago"
+      "date": "5 days ago"
     }
 ,
     {
       "hash": "6f90c1c5",
       "subject": "fix(ci): do not push dashboard data from pull_request runs",
       "author": "Instinct",
-      "date": "5 days ago"
-    }
-,
-    {
-      "hash": "141895e8",
-      "subject": "chore: update dashboard data [skip ci]",
-      "author": "Dashboard Bot",
       "date": "5 days ago"
     }
 

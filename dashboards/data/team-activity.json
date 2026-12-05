@@ -1,25 +1,32 @@
 {
-  "timestamp": "2026-12-04T17:31:26Z",
+  "timestamp": "2026-12-05T00:09:36Z",
   "recentCommits": [
+    {
+      "hash": "559d2679",
+      "subject": "chore: update dashboard data [skip ci]",
+      "author": "Dashboard Bot",
+      "date": "7 hours ago"
+    }
+,
     {
       "hash": "e7dd81b2",
       "subject": "chore: update dashboard data [skip ci]",
       "author": "Dashboard Bot",
-      "date": "10 hours ago"
+      "date": "17 hours ago"
     }
 ,
     {
       "hash": "876906ca",
       "subject": "chore: update dashboard data [skip ci]",
       "author": "Dashboard Bot",
-      "date": "31 hours ago"
+      "date": "2 days ago"
     }
 ,
     {
       "hash": "d242770d",
       "subject": "chore: update dashboard data [skip ci]",
       "author": "Dashboard Bot",
-      "date": "2 days ago"
+      "date": "3 days ago"
     }
 ,
     {
@@ -60,13 +67,6 @@
     {
       "hash": "7a7effcd",
       "subject": "fix(ci): put the commit-message regex in a variable (bash [[ ]] cannot parse it inline)",
-      "author": "Instinct",
-      "date": "6 days ago"
-    }
-,
-    {
-      "hash": "e9c9e9b5",
-      "subject": "fix(ci): compare commits against the PR head sha, not a branch name that is not checked out",
       "author": "Instinct",
       "date": "6 days ago"
     }
